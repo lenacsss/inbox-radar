@@ -53,3 +53,7 @@ Run the tests with `node test/classify.test.js`.
 * Weekly email with your follow ups
 
 Made by [Elena Cortés](https://lenacsss.github.io). MIT licence.
+
+---
+
+*Designed by Elena Cortés, built with AI assistance.*
